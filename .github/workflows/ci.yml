@@ -32,12 +32,15 @@ jobs:
     runs-on: ubuntu-24.04
     strategy:
       matrix:
-        pdk: [sky130A, gf180mcuD, ihp-sg13g2, ihp-sg13cmos5l , icsprout55]
+        pdk: [sky130A, gf180mcuD, ihp-sg13g2, ihp-sg13cmos5l]
         tile_library: [classic, tiny]
         scl: [default]
         include:
           - pdk: gf180mcuD
             tile_library: tiny
+            scl: gf180mcu_as_sc_mcu7t3v3
+          - pdk: gf180mcuD
+            tile_library: classic
             scl: gf180mcu_as_sc_mcu7t3v3
     name: Tiles (${{ matrix.tile_library }}/${{ matrix.pdk }}/${{ matrix.scl }})
     steps:
@@ -54,7 +57,6 @@ jobs:
         uses: ./.github/actions/build_nix
         with:
           nix_system: x86_64-linux
-          derivation: github:mole99/librelane_plugin_fabulous
       - name: Get the tile library hash
         run: |
           echo "TILE_LIBRARY_SHORT_HASH=$(git rev-parse --short HEAD:ip/fabulous-tiles)" >> $GITHUB_ENV
@@ -90,6 +92,9 @@ jobs:
         include:
           - pdk: gf180mcuD
             fabric: tiny_fabric_5x5
+            scl: gf180mcu_as_sc_mcu7t3v3
+          - pdk: gf180mcuD
+            fabric: classic_fabric_10x10
             scl: gf180mcu_as_sc_mcu7t3v3
     name: Fabric (${{ matrix.fabric }}/${{ matrix.pdk }}/${{ matrix.scl }})
     steps:
