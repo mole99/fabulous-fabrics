@@ -1,30 +1,9 @@
 {
   "nodes": {
-    "ciel": {
-      "inputs": {
-        "nix-eda": [
-          "librelane",
-          "nix-eda"
-        ]
-      },
-      "locked": {
-        "lastModified": 1792594071,
-        "narHash": "sha256-IEeNYjmA7geiHCVzjadDzy77STbbWmie47HF63bqMqk=",
-        "owner": "fossi-foundation",
-        "repo": "ciel",
-        "rev": "d2eb3cf1c43f0f8522e93c537f8fca50781216d5",
-        "type": "github"
-      },
-      "original": {
-        "owner": "fossi-foundation",
-        "ref": "3.2.0",
-        "repo": "ciel",
-        "type": "github"
-      }
-    },
     "devshell": {
       "inputs": {
         "nixpkgs": [
+          "librelane_plugin_fabulous",
           "librelane",
           "nix-eda",
           "nixpkgs"
@@ -62,17 +41,16 @@
     },
     "librelane": {
       "inputs": {
-        "ciel": "ciel",
         "devshell": "devshell",
         "flake-compat": "flake-compat",
         "nix-eda": "nix-eda"
       },
       "locked": {
-        "lastModified": 1793785744,
-        "narHash": "sha256-rSfaTSQKUhQ+JuBwkDuZQDBvoO6ye/A4aBWCNRu/fyc=",
+        "lastModified": 1795429462,
+        "narHash": "sha256-hYr2Vn+3RSRTl4suTioYi66JzMujPrDEe9wCYhLSais=",
         "owner": "librelane",
         "repo": "librelane",
-        "rev": "05b5efa1b02562aaeb7a32fbe0bd7d0092c30327",
+        "rev": "b505b568d9878cd2d14d1552c356e9a3462de1a2",
         "type": "github"
       },
       "original": {
@@ -84,21 +62,19 @@
     },
     "librelane_plugin_fabulous": {
       "inputs": {
-        "librelane": [
-          "librelane"
-        ]
+        "librelane": "librelane"
       },
       "locked": {
-        "lastModified": 1794157925,
-        "narHash": "sha256-JFFweRIrWuV0BpmKHHJHJ3hHPDfkCP75jO9Z8K0Hcw4=",
+        "lastModified": 1796217300,
+        "narHash": "sha256-ywT8JYynVUZbFRkGlpikT0VArbMNCOSUrvv2m1FQWQE=",
         "owner": "mole99",
         "repo": "librelane_plugin_fabulous",
-        "rev": "985155363f6b20098bc5659b0bab041c889b041c",
+        "rev": "f6d1093e0bc8ba6104d2e64c21816ab92207b21a",
         "type": "github"
       },
       "original": {
         "owner": "mole99",
-        "ref": "1.15.1",
+        "ref": "1.18.2",
         "repo": "librelane_plugin_fabulous",
         "type": "github"
       }
@@ -108,16 +84,16 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1793747748,
-        "narHash": "sha256-kL4umvJaFzWYqqUaGIzZHYIiwBXIWom01tXZe5IJXKM=",
+        "lastModified": 1795176084,
+        "narHash": "sha256-geJM8T3efY5Uza3GHq3YWrqPk5WNVDggDt3GaWLI2pI=",
         "owner": "fossi-foundation",
         "repo": "nix-eda",
-        "rev": "64085f8c13751f27dbf66b5b7bccc30dde23d7f1",
+        "rev": "daa7016899028a984a82c62a15201dd4531b8823",
         "type": "github"
       },
       "original": {
         "owner": "fossi-foundation",
-        "ref": "7.15.0",
+        "ref": "7.21.0",
         "repo": "nix-eda",
         "type": "github"
       }
@@ -140,7 +116,6 @@
     },
     "root": {
       "inputs": {
-        "librelane": "librelane",
         "librelane_plugin_fabulous": "librelane_plugin_fabulous"
       }
     }
